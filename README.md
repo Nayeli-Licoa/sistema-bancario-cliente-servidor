@@ -81,6 +81,11 @@ de la interfaz de cliente.
 
 </details>
 
+### Script de base de datos
+El script de creación de la base de datos MySQL está disponible en [`script-base-datos.sql`](script-base-datos.sql).
+
+---
+
 ## Aprendizajes
 
 Diseño orientado a objetos aplicado a un caso real de dominio bancario, arquitectura
