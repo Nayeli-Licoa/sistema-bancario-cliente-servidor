@@ -49,6 +49,17 @@ arquitectura de componentes y diagramas de secuencia para los flujos principales
 Actualmente en proceso de codificación de la lógica del servidor y construcción
 de la interfaz de cliente.
 
+## Evidencia del diseño y arquitectura
+
+### Diagrama de clases (UML)
+![Diagrama de clases](images/Diagrama-de-clase.png)
+
+### Casos de uso y arquitectura
+* **Casos de Uso:**
+  ![Casos de uso](images/Diagrama-caso-de-uso.png)
+* **Arquitectura / Componentes:**
+  ![Arquitectura](images/diagrama-de-componentes-o-arquitectura.png)
+
 ### Diagramas de secuencia
 
 <details>
