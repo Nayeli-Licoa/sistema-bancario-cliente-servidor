@@ -80,6 +80,7 @@ de la interfaz de cliente.
 > alcance académico del proyecto, sin integración real con sistemas bancarios externos.
 
 </details>
+
 ## Aprendizajes
 
 Diseño orientado a objetos aplicado a un caso real de dominio bancario, arquitectura
