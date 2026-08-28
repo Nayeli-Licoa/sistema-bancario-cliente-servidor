@@ -1,2 +1,54 @@
-# sistema-bancario-cliente-servidor
-Sistema bancario transaccional desarrollado en Java bajo arquitectura cliente-servidor de 3 niveles (Patrón BCE) con base de datos MySQL y multihilo.
+# Sistema Bancario Cliente-Servidor (Java)
+
+Proyecto individual iniciado en la materia **Programación Orientada a Objetos II**
+(Universidad de Guayaquil), que continúo desarrollando de forma autónoma como
+proyecto personal para profundizar en la tecnología.
+
+## Descripción
+
+Sistema bancario con arquitectura **cliente-servidor de tres niveles** (Cliente,
+Servidor, Base de Datos/Persistencia), diseñado bajo el patrón **Boundary-Control-Entity
+(BCE)** aplicando Programación Orientada a Objetos.
+
+## Alcance funcional
+
+- Gestión de cuentas de usuario (CRUD)
+- Operaciones de cajero automático: consulta de saldo, depósitos, retiros
+- Transferencias internas y a bancos externos
+- Control de historial de transacciones
+
+*Fuera de alcance: créditos, préstamos y hardware físico.*
+
+## Tenologías y componentes técnicos
+
+- **Java** — Programación Orientada a Objetos, con clases estructuradas
+  (`Cliente`, `Cuenta`, `Movimiento`) aplicando encapsulamiento y relaciones de
+  multiplicidad.
+- **MySQL** — capa de persistencia para almacenamiento permanente y procesamiento
+  de consultas según los diagramas de secuencia del sistema.
+- **Multihilos (Threads)** — mecanismo en el servidor para gestionar múltiples
+  conexiones y solicitudes concurrentes de varios clientes de forma simultánea,
+  sin bloquear el sistema.
+
+## Arquitectura
+
+Arquitectura cliente-servidor de tres capas bajo el patrón **Boundary-Control-Entity (BCE)**:
+
+`Cliente (Boundary)` → `Servidor (Control)` → `Base de Datos (Entity/Persistencia)`
+
+El **Cliente (Boundary)** recibe la interacción del usuario (ej. una solicitud de
+depósito). El **Servidor (Control)** aplica la lógica y las reglas de negocio
+(ej. valida que la cuenta exista y tenga saldo suficiente). La **Base de Datos
+(Entity/Persistencia)** almacena y actualiza la información de forma permanente.
+
+## Estado actual del proyecto
+
+**En desarrollo activo.** Modelado UML completado y base de datos ya creada.
+Actualmente en proceso de codificación de la lógica del servidor y construcción
+de la interfaz de cliente.
+
+## Aprendizajes
+
+Diseño orientado a objetos aplicado a un caso real de dominio bancario, arquitectura
+cliente-servidor en capas, modelado de bases de datos relacionales, y manejo de
+concurrencia mediante programación multihilo.
