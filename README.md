@@ -41,9 +41,11 @@ depósito). El **Servidor (Control)** aplica la lógica y las reglas de negocio
 (ej. valida que la cuenta exista y tenga saldo suficiente). La **Base de Datos
 (Entity/Persistencia)** almacena y actualiza la información de forma permanente.
 
-## Estado actual del proyecto
+## 🚧 Estado actual del proyecto
 
-**En desarrollo activo.** Modelado UML completado y base de datos ya creada.
+**En desarrollo activo.** Fase de diseño completada: diagrama de clases, casos de uso,
+arquitectura de componentes y diagramas de secuencia para los flujos principales
+(login, consultas, retiros y transferencias). Base de datos MySQL ya creada.
 Actualmente en proceso de codificación de la lógica del servidor y construcción
 de la interfaz de cliente.
 
