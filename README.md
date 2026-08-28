@@ -54,29 +54,21 @@ de la interfaz de cliente.
 <details>
 <summary>🔍 Haz clic aquí para ver todos los diagramas de secuencia</summary>
 
-**Inicio de sesión**
-<img src="images/diagrama-de-secuencia-inicio%20de%20seccion.png" width="600"/>
+<br>
 
-**Consultar saldo**
-<img src="images/diagrama-de-secuencia-Consultar-saldo.png" width="600"/>
-
-**Consultar movimientos**
-<img src="images/diagrama-de-secuencia-consultar-movimientos.png" width="600"/>
-
-**Retirar dinero**
-<img src="images/diagrama-de-secuencia-retirar-dinero.png" width="600"/>
-
-**Transferencia interna**
-<img src="images/diagrama-de-secuencia-transferencia-interna.png" width="600"/>
-
-**Transferencia a banco externo**
-<img src="images/diagrama-de-secuencia-transferencia-a-banco-externo.png" width="600"/>
+| | |
+|:---:|:---:|
+| **Inicio de sesión** | **Consultar saldo** |
+| <img src="images/diagrama-de-secuencia-inicio%20de%20seccion.png" width="380"/> | <img src="images/diagrama-de-secuencia-Consultar-saldo.png" width="380"/> |
+| **Consultar movimientos** | **Retirar dinero** |
+| <img src="images/diagrama-de-secuencia-consultar-movimientos.png" width="380"/> | <img src="images/diagrama-de-secuencia-retirar-dinero.png" width="380"/> |
+| **Transferencia interna** | **Transferencia a banco externo** |
+| <img src="images/diagrama-de-secuencia-transferencia-interna.png" width="380"/> | <img src="images/diagrama-de-secuencia-transferencia-a-banco-externo.png" width="380"/> |
 
 > **Nota:** la transferencia a banco externo se diseñó como flujo simulado dentro del
 > alcance académico del proyecto, sin integración real con sistemas bancarios externos.
 
 </details>
-
 ## Aprendizajes
 
 Diseño orientado a objetos aplicado a un caso real de dominio bancario, arquitectura
