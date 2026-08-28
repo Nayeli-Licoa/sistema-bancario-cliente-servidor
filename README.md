@@ -49,6 +49,34 @@ arquitectura de componentes y diagramas de secuencia para los flujos principales
 Actualmente en proceso de codificación de la lógica del servidor y construcción
 de la interfaz de cliente.
 
+### Diagramas de secuencia
+
+<details>
+<summary>🔍 Haz clic aquí para ver todos los diagramas de secuencia</summary>
+
+**Inicio de sesión**
+<img src="images/diagrama-de-secuencia-inicio%20de%20seccion.png" width="600"/>
+
+**Consultar saldo**
+<img src="images/diagrama-de-secuencia-Consultar-saldo.png" width="600"/>
+
+**Consultar movimientos**
+<img src="images/diagrama-de-secuencia-consultar-movimientos.png" width="600"/>
+
+**Retirar dinero**
+<img src="images/diagrama-de-secuencia-retirar-dinero.png" width="600"/>
+
+**Transferencia interna**
+<img src="images/diagrama-de-secuencia-transferencia-interna.png" width="600"/>
+
+**Transferencia a banco externo**
+<img src="images/diagrama-de-secuencia-transferencia-a-banco-externo.png" width="600"/>
+
+> **Nota:** la transferencia a banco externo se diseñó como flujo simulado dentro del
+> alcance académico del proyecto, sin integración real con sistemas bancarios externos.
+
+</details>
+
 ## Aprendizajes
 
 Diseño orientado a objetos aplicado a un caso real de dominio bancario, arquitectura
