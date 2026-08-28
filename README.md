@@ -82,7 +82,7 @@ de la interfaz de cliente.
 </details>
 
 ### Script de base de datos
-El script de creación de la base de datos MySQL está disponible en el archivo [script-base-datos.sql](./script-base-datos.sql).
+El script de creación de la base de datos MySQL está disponible en [script-base-datos.sql](images/script-base-datos.sql).
 
 ## Aprendizajes
 
